@@ -1,0 +1,188 @@
+TC-001: Addition of Two Positive Numbers
+
+Test Case ID: TC-001
+Test Description: Verify that the calculator correctly adds two positive integers.
+Preconditions: Calculator application is open and ready for input.
+Test Steps:
+
+Enter 5
+Press +
+Enter 3
+Press =
+
+
+Expected Result: Output displays 8
+
+
+TC-002: Subtraction Resulting in Negative Number
+
+Test Case ID: TC-002
+Test Description: Verify subtraction where result is a negative number.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 3
+Press -
+Enter 9
+Press =
+
+
+Expected Result: Output displays -6
+
+
+TC-003: Multiplication of Positive and Negative Numbers
+
+Test Case ID: TC-003
+Test Description: Verify multiplication of a positive and a negative number.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter -4
+Press ×
+Enter 5
+Press =
+
+
+Expected Result: Output displays -20
+
+
+TC-004: Division of Two Positive Numbers
+
+Test Case ID: TC-004
+Test Description: Verify that the calculator correctly divides two positive numbers.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 10
+Press ÷
+Enter 2
+Press =
+
+
+Expected Result: Output displays 5
+
+
+TC-005: Division by Zero
+
+Test Case ID: TC-005
+Test Description: Verify that dividing by zero returns an appropriate error.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 7
+Press ÷
+Enter 0
+Press =
+
+
+Expected Result: Error message displayed — e.g., "Error: Division by zero is not allowed"
+
+
+TC-006: Decimal Number Addition
+
+Test Case ID: TC-006
+Test Description: Verify addition with decimal (floating-point) numbers.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 1.5
+Press +
+Enter 2.3
+Press =
+
+
+Expected Result: Output displays 3.8
+
+
+TC-007: BODMAS / Order of Operations
+
+Test Case ID: TC-007
+Test Description: Verify the calculator respects operator precedence (BODMAS).
+Preconditions: Calculator supports expression input.
+Test Steps:
+
+Enter 2 + 3 × 4
+Press =
+
+
+Expected Result: Output displays 14 (multiplication before addition)
+
+
+TC-008: Non-Numeric Character Input
+
+Test Case ID: TC-008
+Test Description: Verify that non-numeric characters are rejected as input.
+Preconditions: Calculator is open.
+Test Steps:
+
+Attempt to type abc into the input field
+Press =
+
+
+Expected Result: Input is either blocked/ignored, or an error message is shown — e.g., "Invalid input: only numbers are accepted"
+
+
+TC-009: Addition with Zero
+
+Test Case ID: TC-009
+Test Description: Verify that adding zero does not change the number.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 99
+Press +
+Enter 0
+Press =
+
+
+Expected Result: Output displays 99
+
+
+TC-010: Large Number Multiplication
+
+Test Case ID: TC-010
+Test Description: Verify the calculator handles large number multiplication correctly.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 999999
+Press ×
+Enter 999999
+Press =
+
+
+Expected Result: Output displays 999998000001
+
+
+TC-011: Decimal Division
+
+Test Case ID: TC-011
+Test Description: Verify division that results in a repeating/non-terminating decimal is handled gracefully.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 1
+Press ÷
+Enter 3
+Press =
+
+
+Expected Result: Output displays a rounded result, e.g., 0.3333 or 0.33 depending on precision setting
+
+
+TC-012: Chained Operations
+
+Test Case ID: TC-012
+Test Description: Verify the result of chaining multiple operations in sequence.
+Preconditions: Calculator is open.
+Test Steps:
+
+Enter 10
+Press +
+Enter 5
+Press -
+Enter 3
+Press =
+
+
+Expected Result: Output displays 12
